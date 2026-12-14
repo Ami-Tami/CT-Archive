@@ -1,4 +1,4 @@
-# Gabriela's CT Archive
+# Ami-Tami's CT Archive
 This repo contains all my Custom Tracks I've ever made including these not released on the Wiiki due to various reasons, or made for Jams or other Competitions.
 
 Some of Custom Tracks in this repo will have a information attached to it, explaining the possible lore or reason why I have decided to make them.
